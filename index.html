@@ -1,0 +1,77 @@
+﻿<!doctype html>
+<html lang="hy">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Բարեկենդան Ճէոփարտի</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="hero">
+      <nav class="nav">
+        <div class="logo">ԲԱՐԵԿԵՆԴԱՆ</div>
+        <div class="meta">5 կատեգորիա · 5 մակարդակ · 3-5 դասարաններու</div>
+      </nav>
+      <div class="hero-content">
+        <h1>Բարեկենդան Ճէոփարտի</h1>
+        <p>
+          Ուրախ տօն, դիմակներ, խաղեր ու համեղ սեղան։ Խաղը նախատեսուած է 3-5
+          դասարաններու համար։
+        </p>
+        <div class="hero-actions">
+          <button class="primary" id="startBtn">Սկսիլ խաղը</button>
+          <button class="secondary" id="restartBtn">Վերսկսիլ խաղը</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="board" aria-live="polite">
+      <div class="board-message" id="boardMessage">
+        Աւելացրէ խումբեր, ապա սեղմէ «Սկսիլ խաղը»՝ հարցերը տեսնելու համար։
+      </div>
+      <section class="categories" id="categories"></section>
+      <section class="grid" id="grid"></section>
+    </main>
+
+    <aside class="scoreboard">
+      <div class="teams">
+        <h3>Խումբեր</h3>
+        <div class="team-form">
+          <input id="teamName" type="text" placeholder="Խումբի անուն" maxlength="20" />
+          <button class="secondary" id="addTeam">Ավելցնել</button>
+        </div>
+        <div class="team-actions">
+          <div class="active-team" id="activeTeam">Ակտիվ խումբ՝ —</div>
+          <button class="secondary" id="nextTeam">Յաջորդ խումբ</button>
+          <button class="secondary" id="deleteTeam">Ջնջել խումբը</button>
+        </div>
+        <div class="team-list" id="teamList"></div>
+      </div>
+      <div>
+        <h3>Յուշում</h3>
+        <p class="hint" id="hint">Սեղմէ հարցի վրայ ու ընտրե՛ ճիշտ պատասխանը։</p>
+      </div>
+    </aside>
+
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true">
+        <button class="close" id="closeModal" aria-label="Փակել">×</button>
+        <div class="modal-meta" id="modalMeta"></div>
+        <h2 id="question"></h2>
+        <div class="answers" id="answers"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      Բարեկենդան Ճէոփարտի · Ուրախ խաղ 3-5 դասարաններու համար
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
